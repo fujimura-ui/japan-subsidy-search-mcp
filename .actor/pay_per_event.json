@@ -1,0 +1,7 @@
+{
+  "tool-call": {
+    "eventTitle": "MCP tool call",
+    "eventDescription": "One subsidy search or one subsidy detail retrieval",
+    "eventPriceUsd": 0.02
+  }
+}

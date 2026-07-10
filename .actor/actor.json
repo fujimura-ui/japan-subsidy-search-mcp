@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "japan-subsidy-search-mcp",
+  "title": "Japan Subsidy Search MCP (日本の補助金検索)",
+  "description": "MCP server for searching Japanese government subsidies & grants in real time. Official jGrants data: deadlines, amounts, eligibility.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "input": {
+    "title": "Japan Subsidy Search MCP",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {},
+    "required": []
+  }
+}
